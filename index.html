@@ -9,13 +9,13 @@ html[data-alt="1"]{--bg:#16140b;--fg:#fff3c4;--muted:#d8ca8e;--accent:#ffd84a;--
 .pxh{position:relative;overflow:hidden;isolation:isolate;background:var(--bg);min-height:min(760px,calc(100svh - 74px));display:flex;flex-direction:column;justify-content:center;--hill:96px}
 .pxl{position:absolute;left:0;right:0;top:-12%;bottom:-12%;will-change:transform;pointer-events:none}
 .pxl.far{z-index:0;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 24 24' fill='%23000' fill-opacity='.05'%3E%3Ccircle cx='7' cy='9' r='2'/%3E%3Ccircle cx='12' cy='6' r='2'/%3E%3Ccircle cx='17' cy='9' r='2'/%3E%3Cpath d='M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2z'/%3E%3C/svg%3E") 0 0/90px 90px}
-.pxl.mid{z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='230' height='230' viewBox='0 0 24 24' fill='%23000' fill-opacity='.07' transform='rotate(-14 12 12)'%3E%3Ccircle cx='7' cy='9' r='2'/%3E%3Ccircle cx='12' cy='6' r='2'/%3E%3Ccircle cx='17' cy='9' r='2'/%3E%3Cpath d='M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2z'/%3E%3C/svg%3E") 40px 20px/230px 230px}
+.pxl.mid{z-index:1;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 24 24' fill='%23000' fill-opacity='.035' transform='rotate(-14 12 12)'%3E%3Ccircle cx='7' cy='9' r='2'/%3E%3Ccircle cx='12' cy='6' r='2'/%3E%3Ccircle cx='17' cy='9' r='2'/%3E%3Cpath d='M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2z'/%3E%3C/svg%3E") 40px 20px/180px 180px}
 html[data-alt="1"] .pxl.far{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90' viewBox='0 0 24 24' fill='%23ffd84a' fill-opacity='.05'%3E%3Ccircle cx='7' cy='9' r='2'/%3E%3Ccircle cx='12' cy='6' r='2'/%3E%3Ccircle cx='17' cy='9' r='2'/%3E%3Cpath d='M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2z'/%3E%3C/svg%3E")}
-html[data-alt="1"] .pxl.mid{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='230' height='230' viewBox='0 0 24 24' fill='%23ffd84a' fill-opacity='.07' transform='rotate(-14 12 12)'%3E%3Ccircle cx='7' cy='9' r='2'/%3E%3Ccircle cx='12' cy='6' r='2'/%3E%3Ccircle cx='17' cy='9' r='2'/%3E%3Cpath d='M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2z'/%3E%3C/svg%3E")}
+html[data-alt="1"] .pxl.mid{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 24 24' fill='%23ffd84a' fill-opacity='.04' transform='rotate(-14 12 12)'%3E%3Ccircle cx='7' cy='9' r='2'/%3E%3Ccircle cx='12' cy='6' r='2'/%3E%3Ccircle cx='17' cy='9' r='2'/%3E%3Cpath d='M8 17c0-3 2-5 4-5s4 2 4 5c0 2-2 2-4 2s-4 0-4-2z'/%3E%3C/svg%3E")}
 .glow{position:absolute;border-radius:50%;background:radial-gradient(closest-side,rgba(255,250,222,.95),rgba(255,243,196,.55) 55%,rgba(255,243,196,0));}
 html[data-alt="1"] .glow{background:radial-gradient(closest-side,rgba(255,216,74,.20),rgba(255,216,74,.07) 60%,rgba(255,216,74,0))}
-.g1{width:min(46vw,560px);aspect-ratio:1;left:max(-4vw,calc(50% - 760px));bottom:4%}
-.g2{width:min(44vw,540px);aspect-ratio:1;right:max(-4vw,calc(50% - 760px));bottom:6%}
+.g1{width:min(46vw,560px);aspect-ratio:1;left:max(0px,calc(50% - 760px));bottom:4%}
+.g2{width:min(44vw,540px);aspect-ratio:1;right:max(0px,calc(50% - 760px));bottom:6%}
 .pxw{position:relative;z-index:2;width:100%;padding-top:56px;padding-bottom:calc(var(--hill) + 40px)}
 .pxt{max-width:640px;margin:0 auto;text-align:center}
 .pxt .lead{margin:0 auto 26px}
@@ -38,7 +38,7 @@ html[data-alt="1"] .glow{background:radial-gradient(closest-side,rgba(255,216,74
  .pup{width:min(46vw,300px);left:3vw}
  .kit{width:min(41vw,270px);right:4vw}
  .pet{bottom:calc(var(--hill) * .05)}
- .g1{width:70vw;left:-14vw;bottom:2%} .g2{width:66vw;right:-12vw;bottom:3%}
+ .g1{width:58vw;left:0;bottom:2%} .g2{width:54vw;right:0;bottom:3%}
 }
 @media(prefers-reduced-motion:reduce){.pet{animation:none}.pxl{will-change:auto}}
 </style></head><body class="v08" data-altkind="dark"><header class="hdr"><div class="wrap"><a class="logo" href="index.html"><b>ЛапиноВет<i></i></b><small>Ветеринарный центр</small></a><button class="burger" aria-label="Меню">☰</button><nav class="nav"><a href="index.html" class=on>Главная</a><a href="uslugi.html">Услуги и цены</a><a href="kontakty.html">Контакты</a></nav><div class="a11y d"><button data-a="minus" title="Мельче">А−</button><button data-a="plus" title="Крупнее">А+</button><button data-a="hc" title="Версия для слабовидящих">◐</button><button data-a="alt" title="Тёмная тема">☾</button></div><a class="nw hphone d" href="tel:+78126678118">+7 (812) 667-81-18</a><button class="btn d hbtn" data-a="rec">Записаться</button></div></header><main><section class="pxh" id="pxh" aria-label="Первый экран">
